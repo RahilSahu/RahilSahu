@@ -2,7 +2,7 @@
 
 **Penetration Tester and AppSec Engineer, building security tools, applied AI products, and systems software in the open.**
 
-I help build secure applications by identifying risks before attackers do. By day: 4+ years of VAPT across web, mobile, API, network and thick-client applications, source-code review, cloud security validation and ISO 27001 work at TeamLease RegTech. In the open: the projects below, every one of them working software with tests, not demos.
+I help build secure applications by identifying risks before attackers do. By day: 4.8 years of VAPT across web, mobile, API, network and thick-client applications, source-code review, cloud security validation and ISO 27001 work at TeamLease RegTech. In the open: the projects below, every one of them working software with tests, not demos.
 
 **Latest:** SecuritySuite v4.1, a Burp alternative for Android (signed APK on the releases page), RenewalRadar v1.1 (statement-import automation, still fully local) and Cial.ai v1.0 (speak Hindi, send polished English, on Android).
 
@@ -26,9 +26,19 @@ I help build secure applications by identifying risks before attackers do. By da
 | [kubeposture](https://github.com/RahilSahu/kubeposture) | Kubernetes security / Go | **KubePosture**: a Go CLI that audits Kubernetes manifests against 26 CIS-referenced rules (privileged containers, RBAC wildcards, secrets in env, missing probes and limits, and more), with table, JSON and SARIF output and CI exit codes. 50 tests across loader, rules, reporting and end-to-end layers |
 | [secretsweep](https://github.com/RahilSahu/secretsweep) | Secrets detection / Rust | **SecretSweep**: a Rust CLI that sweeps working trees and git history for leaked credentials: 100 provider patterns (AWS, GitHub, Slack, Stripe, OpenAI and more) plus a Shannon-entropy heuristic, redacted previews and fingerprints only, baselines and allowlists for team adoption, text, JSON and SARIF output. It also opens zip archives, scans their text entries, and warns when an archive pairs an executable with a launcher script, the shape a real malware lure used to hide its payload. v1.2 adds lure and redirector detection: a structural check for remote-config redirector pages, file-host and shortener download-lure links, and instructions to disable antivirus protection. 197 tests including a real git-history integration test |
 | [pulseboard](https://github.com/RahilSahu/pulseboard) | Data / TypeScript analytics | **PulseBoard**: self-hosted, cookieless web analytics in TypeScript. A 693-byte tracker, no raw IPs or user agents stored, unique visitors as a daily-rotating salted hash (labelled an estimate), DuckDB columnar storage, and a server-rendered dashboard. Runs with Docker or plain Node. 61 tests across parsing, privacy, validation, aggregation and HTTP layers |
+| [varta-samkara](https://github.com/RahilSahu/varta-samkara) | News platform | **Varta Samkara** (live at varta-samkara.vercel.app): an Indian news and explainers site with verified-news articles, daily general-knowledge quizzes and study material, built and maintained end to end |
+
+## Vulnerability research
+
+I hunt vulnerabilities in widely used open source software and disclose them responsibly, always with a working proof of concept attached at filing time.
+
+- **MCP fetch server** (modelcontextprotocol/servers): robots.txt normalisation bypass. Published as [GHSA-g7v6-hfx3-8rv6](https://github.com/advisories/GHSA-g7v6-hfx3-8rv6)
+- **Portainer**: four findings accepted and consolidated by the maintainers as security advisories (publication pending)
+- Further reports in triage and review across the GitHub Advisory Database, HackerOne and vendor security channels, including BentoML, LibreChat and Flowise
 
 ## Open source contributions
 
+- **PayloadsAllTheThings** (82k+ stars): PR #875, a CVE Exploits entry documenting the Next.js middleware authorisation bypass (CVE-2025-29927), the project's first Next.js coverage
 - **OWASP CheatSheetSeries**: invited by maintainer @mackowski to review PR #2908 (NPM Security Cheat Sheet, "Inspecting a project you did not write"); review and approval posted, two completeness findings addressed by the author.
 - **Google osv-scanner**: contributor on issue #570 (CLI help documentation).
 - **pypa/pip-audit**: a tested fix for the `--fix` side of duplicate requirements (#564), prepared on a fork branch; the upstream repo currently restricts interaction to prior contributors, so submission waits for that to lift.
@@ -65,6 +75,10 @@ All tools are for authorised testing, defence and learning. Test files use harml
 ## Skills and tooling
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
@@ -86,7 +100,8 @@ Application and API security, mobile security, network VAPT, OWASP Top 10 and AP
 
 ## Elsewhere
 
-- Portfolio: https://rahilsahu.github.io
+- Portfolio: https://rahilsahu-portfolio.netlify.app
+- All my links: https://rahil-links.vercel.app
 - LinkedIn: https://www.linkedin.com/in/rahilsahu
 - Email: rahilsahu.jobs@gmail.com
 - Based in Sagar, Madhya Pradesh, India. Open to remote roles internationally, and relocation for the right role.
