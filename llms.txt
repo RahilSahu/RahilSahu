@@ -1,0 +1,43 @@
+# Rahil Sahu
+
+> Rahil Sahu is a Penetration Tester and Application Security Engineer with 4.8 years of experience in VAPT and application security at TeamLease RegTech, based in India. He builds open-source security tools, AI security tooling and applied AI products, all published on GitHub under the username RahilSahu.
+
+## About
+
+Rahil Sahu helps build secure applications by identifying risks before attackers do. His day work covers VAPT across web, mobile, API, network and thick-client applications, source code review, cloud security validation and ISO 27001 work at TeamLease RegTech, a compliance and license-management SaaS company. His open-source work covers security testing tools, an LLM security scanner, Kubernetes and secrets scanners, and applied AI products. Every project is working software with tests, not a demo.
+
+## Expertise
+
+- Cybersecurity and application security (AppSec)
+- Penetration testing and VAPT: web, mobile, API, network and thick-client
+- Cloud security: AWS security and Microsoft Azure security, cloud misconfiguration assessment
+- AI security and LLM security: prompt injection, jailbreaks, system prompt leakage, OWASP LLM Top 10 2025
+- API security and OWASP Top 10 / OWASP API Security Top 10
+- Kubernetes security and CIS Benchmark checks
+- Secrets scanning and DevSecOps tooling
+- Source code review and secure SDLC
+
+## Flagship projects
+
+- [SecuritySuite](https://github.com/RahilSahu/securitysuite): a Burp Suite alternative for Android and the web, with an intercepting browser, Intruder, Repeater, Decoder, Comparer, Sequencer and a passive scanner. Live at https://securitysuite-woad.vercel.app
+- [Aegis Security Platform](https://github.com/RahilSahu/aegis-security-platform): the verification layer for security findings. It ingests Nuclei, ZAP and generic scanner output, deduplicates across tools, verifies findings with deterministic non-destructive checks, and triages with AI that advises but never decides.
+- [LLMPosture](https://github.com/RahilSahu/llmposture): a behavioural security scanner for LLMs, 76 probes in 9 packs mapped to the OWASP LLM Top 10 2025. Live web scanner at https://llmposture.vercel.app
+- [KubePosture](https://github.com/RahilSahu/kubeposture): an offline Kubernetes security posture scanner for YAML manifests, 26 CIS-aligned checks, written in Go.
+- [SecretSweep](https://github.com/RahilSahu/secretsweep): an offline secrets scanner for repositories and CI, written in Rust, with 100 provider pattern rules, entropy detection and git history scanning.
+- [AdaptiveChat](https://github.com/RahilSahu/adaptive-llm-chatbot): a document-chat product with LangGraph orchestration, per-message self-adjusting temperature, input and output guardrails and LangSmith tracing.
+- [AgentForge](https://github.com/RahilSahu/agentforge): a production-pattern multi-agent framework on LangGraph with supervisor routing, validated tool calls and a human-approval gate for sensitive tools.
+- [PulseBoard](https://github.com/RahilSahu/pulseboard): self-hosted, cookieless, privacy-first web analytics with a DuckDB storage engine.
+- [Cloud Misconfiguration Scanner](https://github.com/RahilSahu/cloud-misconfiguration-scanner): checks public exposure and dangerous configuration across AWS, Azure, GCP and OCI.
+
+## Links
+
+- Portfolio: https://rahilsahu-portfolio.netlify.app
+- Resume (PDF): https://rahilsahu-portfolio.netlify.app/resume.pdf
+- GitHub: https://github.com/RahilSahu
+- LinkedIn: https://www.linkedin.com/in/rahilsahu
+
+## Author
+Rahil Sahu, Penetration Tester and Application Security Engineer (4.8 years, TeamLease RegTech). Expertise: application security, VAPT, cloud security (AWS and Azure), AI security and LLM security, API security, OWASP.
+- Portfolio: https://rahilsahu-portfolio.netlify.app
+- GitHub: https://github.com/RahilSahu
+- LinkedIn: https://www.linkedin.com/in/rahilsahu
